@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="uk" class="theme-light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя особиста сторінка</title>
+  <script>
+    (function () {
+      var savedTheme = localStorage.getItem("personalPageTheme");
+      document.documentElement.className = savedTheme === "dark" ? "theme-dark" : "theme-light";
+    }());
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Основна навігація">
+      <a class="brand" href="index.html">Маргарита Смолоусова</a>
+      <div class="nav-links">
+        <a class="active" href="index.html" aria-current="page">Головна</a>
+        <a href="project.html">Мій улюблений проєкт</a>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="Перемикач теми">
+        <button class="theme-button" type="button" data-theme="light" aria-pressed="true" onclick="setTheme('light')">Світла</button>
+        <button class="theme-button" type="button" data-theme="dark" aria-pressed="false" onclick="setTheme('dark')">Темна</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="hero-copy">
+        <h1>Маргарита Смолоусова</h1>
+        <p class="intro">Добрий день! Мене звати Маргарита. На цій сторонці представлено стислу інформацію про мене, результати складання дисциплін за минулий навчальний семестр, перелік улюблених фільмів, настрій, а також дані про місто мого народження та теперішнього проживання. Окрім цього, створено окрему сторінку для демонстрації інтегрованого 3D-проєкту.</p>
+        <a class="email-link" href="mailto:Marharyta.Smolousova@infiz.khpi.edu.ua">Marharyta.Smolousova@infiz.khpi.edu.ua</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Предмети минулого семестру</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Предмет</th>
+              <th>Викладач</th>
+              <th>Оцінка (Нац/Бал/ECTS)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Математична логіка, теорія алгоритмів та структури даних</td>
+              <td>Татарінова О.А.</td>
+              <td>5/90/A</td>
+            </tr>
+            <tr>
+              <td>Організація баз даних</td>
+              <td>Мартиненко Г.Ю.</td>
+              <td>5/100/A</td>
+            </tr>
+            <tr>
+              <td>Програмування GUI</td>
+              <td>Дашкевич А.О.</td>
+              <td>3/71/D</td>
+            </tr>
+            <tr>
+              <td>Програмування комп'ютерної графіки</td>
+              <td>Марусенко О.М.</td>
+              <td>5/90/A</td>
+            </tr>
+            <tr>
+              <td>Технології програмування</td>
+              <td>Шаповалова М.І.</td>
+              <td>5/94/A</td>
+            </tr>
+            <tr>
+              <td>Іноземна мова</td>
+              <td>Нетецька Т.М.</td>
+              <td>5/90/A</td>
+            </tr>
+            <tr>
+              <td>ОКСВУ 1</td>
+              <td>Азаренкова Л.Л.</td>
+              <td>3/65/D</td>
+            </tr>
+            <tr>
+              <td>Правознавство</td>
+              <td>Кузьменко О.В.</td>
+              <td>5/90/A</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section split-section">
+      <div>
+        <h2>Список улюблених фільмів</h2>
+        <ol class="movie-list">
+          <li><a href="https://uk.wikipedia.org/wiki/Зелена_миля_(фільм)" target="_blank" rel="noopener noreferrer">Зелена миля</a></li>
+          <li><a href="https://uk.wikipedia.org/wiki/Втеча_з_Шоушенка" target="_blank" rel="noopener noreferrer">Втеча з Шоушенка</a></li>
+          <li><a href="https://uk.wikipedia.org/wiki/Острів_проклятих_(фільм)" target="_blank" rel="noopener noreferrer">Острів проклятих</a></li>
+          <li><a href="https://uk.wikipedia.org/wiki/Шоу_Трумена" target="_blank" rel="noopener noreferrer">Шоу Трумена</a></li>
+          <li><a href="https://uk.wikipedia.org/wiki/Інтерстеллар" target="_blank" rel="noopener noreferrer">Інтерстеллар</a></li>
+        </ol>
+      </div>
+      <blockquote>
+        «Ваш час обмежений, не витрачайте його, живучи чужим життям.»
+        <cite>— Стів Джобс</cite>
+      </blockquote>
+    </section>
+
+    <section class="section section-single">
+      <aside class="profile-panel" aria-label="Коротка характеристика">
+        <h2>3 слова, які найбільше мене описують</h2>
+        <div class="word-list">
+          <span>Відповідальна</span>
+          <span>Самоорганізована</span>
+          <span>Наполеглива</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section">
+      <h2>Мій настрій</h2>
+      <div class="mood-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1738732494347-7ecb109a39bd?auto=format&fit=crop&w=900&q=80" alt="Щасливий настрій, кіт усміхається">
+          <figcaption>Щасливий</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1697134065897-d262c9127bd6?auto=format&fit=crop&w=900&q=80" alt="Сумний настрій, кіт із сумним виразом">
+          <figcaption>Сумний</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1579168765467-3b235f938439?auto=format&fit=crop&w=900&q=80" alt="Настрій зараз, сірий смугастий кіт із білою шерстю та зеленими очима">
+          <figcaption>Зараз</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Слайдшоу Баргтехайде, Німеччина</h2>
+      <div class="slideshow" aria-live="polite">
+        <div class="slide active">
+          <img src="images/photo1.jpg" alt="Залізничний вокзал Баргтехайде">
+          <p>Історична будівля залізничного вокзалу</p>
+        </div>
+        <div class="slide">
+          <img src="images/photo2.jpg" alt="Міська ратуша Баргтехайде">
+          <p>Міська ратуша Баргтехайде — адміністративний центр міста</p>
+        </div>
+        <div class="slide">
+          <img src="images/photo3.jpg" alt="Школа імені Анни Франк у Баргтехайде">
+          <p>Школа імені Анни Франк</p>
+        </div>
+        <div class="slide">
+          <img src="images/photo4.jpg" alt="Гімназія Екхорст у Баргтехайде">
+          <p>Гімназія Екхорст</p>
+        </div>
+        <div class="slide">
+          <img src="images/photo5.jpg" alt="Алея на заході сонця">
+          <p>Алея міста на заході сонця</p>
+        </div>
+        <div class="slide">
+          <img src="images/photo6.jpg" alt="Озеро в Баргтехайде">
+          <p>Місцеве озеро</p>
+        </div>
+        <div class="slide">
+          <img src="images/photo7.jpg" alt="Книжковий магазин Bargteheider Buchhandlung">
+          <p>Центральна книгарня міста у вишуканій старовинній архітектурі</p>
+        </div>
+        <div class="slide">
+          <img src="images/photo8.jpg" alt="Німецький будинок узимку під снігом">
+          <p>Старовинний фахверковий будинок під пухнастим зимовим снігом</p>
+        </div>
+        <div class="slideshow-controls">
+          <button type="button" onclick="prevSlide()">Назад</button>
+          <button type="button" onclick="nextSlide()">Вперед</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section city-section">
+      <div>
+        <h2>Моє місто</h2>
+        <p>Місцем мого народження є місто Бахмут — великий промисловий та культурний центр із багатою історією, який у моєму житті уособлює етап становлення та формування особистості. На теперішній час я проживаю в місті Баргтехайде у Німеччині. Це місто стало для мене простором для реалізації нового життєвого етапу, забезпечивши стабільність, високий рівень комфорту та безпеку. Серед переваг Баргтехайде варто відзначити розвинену соціальну інфраструктуру, раціональне міське планування та належне екологічне середовище з великою кількістю зелених зон для відпочинку.</p>
+      </div>
+      <iframe class="map-frame" 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d37765.86155975271!2d10.214744385791061!3d53.729549713076125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47b21f53935e1121%3A0xda05e5aeeb235ecc!2zMjI5NDEg0JHQsNGA0LPRgtC10YXQsNC50LTQtQ!5e0!3m2!1sru!2sde!4v1778984322031!5m2!1sru!2sde" 
+              width="600" 
+              height="450" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Карта міста Баргтехайде">
+      </iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
